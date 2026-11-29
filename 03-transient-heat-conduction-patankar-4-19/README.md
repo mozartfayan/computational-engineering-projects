@@ -137,6 +137,7 @@ python solucao_patankar_419_completo.py
 ## 9. Authors
 
 **Mozart Fayan Michel**
+
 **Michael**
 
 Environmental and Sanitary Engineer | PhD Researcher in Computational Fluid Dynamics (CFD)
