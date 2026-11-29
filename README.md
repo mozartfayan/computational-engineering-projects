@@ -1,37 +1,23 @@
-# Computational Methods in Engineering
-
-A collection of Python projects developed throughout a Computational Methods in Engineering course.
-
-This repository focuses on numerical methods, scientific computing, and computational engineering applications.
-
-## Projects
-
 ### 01. Transient 1D Heat Conduction
 
 **Methods:** Finite Volume Method (FVM), Fully Implicit Time Integration, and Tri-Diagonal Matrix Algorithm (TDMA).
 
 Numerical solution of a one-dimensional transient heat conduction problem, including comparison with an analytical Fourier series solution and numerical error analysis.
 
-[Explore Project 01](./01-transient-heat-conduction/)
+[Explore Project 01](https://github.com/mozartfayan/computational-engineering-projects/tree/main/01-transient-heat-conduction)
 
-### 02. Upcoming Project
+### 02. 1D Convection-Diffusion Heat Transfer
 
-To be added.
+**Methods:** Finite Volume Method (FVM), Central Difference Scheme (CDS), Upwind Differencing Scheme (UDS), and Tri-Diagonal Matrix Algorithm (TDMA).
 
-### 03. Upcoming Project
+Numerical investigation of a one-dimensional steady-state convection-diffusion problem, comparing central difference and upwind discretization schemes with the analytical solution.
 
-To be added.
+[Explore Project 02](https://github.com/mozartfayan/computational-engineering-projects/tree/main/02-1d-convection-diffusion-heat-transfer)
 
-## Technologies
+### 03. Transient 1D Heat Conduction — Patankar (1980), Problem 4.19
 
-- Python
-- NumPy
-- Matplotlib
-- Scientific Computing
-- Numerical Methods
+**Methods:** Finite Volume Method (FVM), Fully Implicit Time Integration, Tri-Diagonal Matrix Algorithm (TDMA), and Fourier Series.
 
-## Author
+Numerical solution of a one-dimensional transient heat conduction problem based on Patankar (1980), Problem 4.19. The implementation includes analytical comparison, temporal evolution analysis, and spatial error visualization.
 
-**Mozart Fayan Michel**
-
-Environmental and Sanitary Engineer | PhD Researcher in Computational Fluid Dynamics (CFD)
+[Explore Project 03](https://github.com/mozartfayan/computational-engineering-projects/tree/main/03-transient-heat-conduction-patankar-4-19)
