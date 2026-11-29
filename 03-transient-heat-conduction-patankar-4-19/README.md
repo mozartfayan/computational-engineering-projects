@@ -4,7 +4,7 @@
 
 This project presents a numerical solution of a one-dimensional transient heat conduction problem based on Problem 4.19 from Patankar (1980).
 
-The numerical model is implemented using the **Finite Volume Method (FVM)** with a **Fully Implicit Time Integration Scheme**. The resulting system of algebraic equations is solved using the **Tri-Diagonal Matrix Algorithm (TDMA)**, also known as the Thomas Algorithm.
+The numerical model is implemented using the **Finite Volume Method (FVM)** with a **Fully Implicit Time Integration Scheme**. The resulting system of algebraic equations is solved using the **Tri-Diagonal Matrix Algorithm (TDMA)**, also known as the Thomas Algorithm. 
 
 The numerical solution is compared with the analytical solution obtained through the method of separation of variables and a Fourier series expansion.
 
