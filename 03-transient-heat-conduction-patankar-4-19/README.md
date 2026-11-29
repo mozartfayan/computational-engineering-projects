@@ -140,4 +140,4 @@ python solucao_patankar_419_completo.py
 
 **Michael**
 
-Environmental and Sanitary Engineer | PhD Researcher in Computational Fluid Dynamics (CFD)
+PhD Researchers in Computational Fluid Dynamics (CFD)
