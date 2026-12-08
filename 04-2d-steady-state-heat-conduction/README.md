@@ -101,10 +101,4 @@ The generated figures are automatically saved in the execution directory.
 
 Sanitary and Environmental Engineer | MSc.
 
-Computational Engineering Projects
 
-[GitHub Profile](https://github.com/mozartfayan)
-
----
-
-*This project is part of a computational engineering portfolio focused on numerical methods, heat transfer, and scientific computing.*
