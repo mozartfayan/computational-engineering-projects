@@ -21,3 +21,11 @@ Numerical investigation of a one-dimensional steady-state convection-diffusion p
 Numerical solution of a one-dimensional transient heat conduction problem based on Patankar (1980), Problem 4.19. The implementation includes analytical comparison, temporal evolution analysis, and spatial error visualization.
 
 [Explore Project 03](https://github.com/mozartfayan/computational-engineering-projects/tree/main/03-transient-heat-conduction-patankar-4-19)
+
+### 04. 2D Steady-State Heat Conduction
+
+**Methods:** Finite Volume Method (FVM), Tri-Diagonal Matrix Algorithm (TDMA), and Alternating Direction Implicit (ADI) Line-by-Line Solution.
+
+Numerical solution of a two-dimensional steady-state heat conduction problem in a rectangular plate, involving prescribed heat flux, fixed temperature, and insulated boundary conditions. The implementation uses alternating horizontal and vertical sweeps to solve the discretized energy equations.
+
+[Explore Project 04](https://github.com/mozartfayan/computational-engineering-projects/tree/main/04-2d-steady-state-heat-conduction)
