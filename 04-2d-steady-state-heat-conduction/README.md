@@ -82,6 +82,20 @@ The program generates two graphical outputs:
 
 The generated figures are automatically saved in the execution directory.
 
+### Figure 1 — 2D Temperature Distribution
+
+Contour plot representing the temperature field throughout the plate.
+
+![2D Temperature Distribution](results/campo_temperatura_2d.png)
+
+### Figure 2 — Horizontal Temperature Profiles
+
+Temperature distributions along the horizontal direction for different vertical positions.
+
+![Horizontal Temperature Profiles](results/perfis_temperatura_linhas_x.png)
+
+
+
 ### Output Files
 
 - `campo_temperatura_2d.png`
